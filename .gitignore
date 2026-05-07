@@ -9,3 +9,4 @@ lost_found.db
 dist/
 build/
 .DS_Store
+venv/
