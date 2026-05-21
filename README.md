@@ -14,7 +14,7 @@ Thapar Institute of Engineering & Technology | B.Tech 2nd Year | 2025–26
 
 A centralized database-driven Lost and Found system for a college campus. Built with SQLite, Flask, and Datasette.
 
-**GitHub Pages site:** https://SomaxSoma.github.io/bhavin-db
+**GitHub Pages site:** https://ctrlv1n.github.io/Lost-and-Found
 
 ## Features
 
