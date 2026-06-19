@@ -1,15 +1,5 @@
 # Lost & Found Portal
 
-**UCS310 – Database Management Systems Project**
-Thapar Institute of Engineering & Technology | B.Tech 2nd Year | 2025–26
-
-**Group Members:**
-- Bhavin Bhatti — 1024030811
-- Bhoomi Mittal — 1024030814
-- Aatish Kumar Sahu — 10240307
-
----
-
 ## Overview
 
 A centralized database-driven Lost and Found system for a college campus. Built with SQLite, Flask, and Datasette.
